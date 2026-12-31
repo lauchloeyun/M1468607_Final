@@ -1,0 +1,154 @@
+﻿case,method,category,place,prompt,changed_pixels,changed_blocks,id_correct,failed_blocks,verdict,detected,located,block_f1,pixel_f1
+0,UDUP,未竄改,,,0,0,,,,,,,
+1,UDUP,日期,日,black printed number 28 on a certificate,1496,4,,,,,,,
+2,UDUP,日期,日,black printed number 15 on a certificate,1496,4,,,,,,,
+3,UDUP,日期,日,black printed number 07 on a certificate,1496,4,,,,,,,
+4,UDUP,日期,日,black printed number 30 on a certificate,1495,4,,,,,,,
+5,UDUP,日期,月,black printed number 7 on a certificate,1224,4,,,,,,,
+6,UDUP,日期,月,black printed number 9 on a certificate,1224,4,,,,,,,
+7,UDUP,日期,月,black printed number 5 on a certificate,1224,4,,,,,,,
+8,UDUP,日期,年,black printed number 112 on a certificate,1904,6,,,,,,,
+9,UDUP,日期,年,black printed number 109 on a certificate,1903,6,,,,,,,
+10,UDUP,日期,年,black printed number 105 on a certificate,1904,6,,,,,,,
+11,UDUP,名次與數字,年度 110,black printed number 112 on a certificate,2320,9,,,,,,,
+12,UDUP,名次與數字,年度 110,black printed number 108 on a certificate,2320,9,,,,,,,
+13,UDUP,名次與數字,數量 3,black printed number 8 on a certificate,1495,4,,,,,,,
+14,UDUP,名次與數字,數量 3,black printed number 5 on a certificate,1496,4,,,,,,,
+15,UDUP,名次與數字,數量 6,black printed number 9 on a certificate,1496,4,,,,,,,
+16,UDUP,名次與數字,數量 6,black printed number 2 on a certificate,1496,4,,,,,,,
+17,UDUP,名次與數字,名次 1,black printed number 2 on a certificate,2464,4,,,,,,,
+18,UDUP,名次與數字,名次 1,black printed number 3 on a certificate,2463,4,,,,,,,
+19,UDUP,內文文字,學校名稱,black printed Chinese characters on a certificate,5880,10,,,,,,,
+20,UDUP,內文文字,稱謂,black printed Chinese characters on a certificate,3024,6,,,,,,,
+21,UDUP,內文文字,第一行,black printed Chinese characters on a certificate,4620,12,,,,,,,
+22,UDUP,內文文字,第一行,black printed Chinese characters on a certificate,4619,15,,,,,,,
+23,UDUP,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,,,,,,,
+24,UDUP,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,,,,,,,
+25,UDUP,內文文字,第二行,black printed Chinese characters on a certificate,4620,12,,,,,,,
+26,UDUP,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,,,,,,,
+27,UDUP,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,,,,,,,
+28,UDUP,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,,,,,,,
+29,UDUP,內文文字,第三行,black printed Chinese characters on a certificate,4620,10,,,,,,,
+30,UDUP,內文文字,第三行,black printed Chinese characters on a certificate,4620,10,,,,,,,
+31,UDUP,內文文字,第四行,black printed Chinese characters on a certificate,4620,10,,,,,,,
+32,UDUP,內文文字,第四行,black printed Chinese characters on a certificate,4620,10,,,,,,,
+33,UDUP,標誌與單位名稱,上方標誌,a round blue logo emblem,9279,12,,,,,,,
+34,UDUP,標誌與單位名稱,上方標誌,a golden star logo emblem,9279,12,,,,,,,
+35,UDUP,標誌與單位名稱,標題左字,one black printed Chinese character,2697,9,,,,,,,
+36,UDUP,標誌與單位名稱,標題右字,one black printed Chinese character,2699,9,,,,,,,
+37,UDUP,標誌與單位名稱,印記中央,a red star emblem logo,8100,16,,,,,,,
+38,UDUP,標誌與單位名稱,印記文字,black bold letters ABC,4416,8,,,,,,,
+39,UDUP,標誌與單位名稱,印記外圈上,white text on a gray green ring,5279,10,,,,,,,
+40,UDUP,標誌與單位名稱,印記外圈下,white text on a gray green ring,5280,10,,,,,,,
+41,UDUP,標誌與單位名稱,單位名稱,black printed Chinese characters on a certificate,4800,10,,,,,,,
+42,UDUP,標誌與單位名稱,單位名稱,black printed Chinese characters on a certificate,4796,10,,,,,,,
+43,UDUP,邊框與空白處,左下空白,a red square ink stamp seal,12090,20,,,,,,,
+44,UDUP,邊框與空白處,右下空白,a handwritten black ink signature,9099,20,,,,,,,
+45,UDUP,邊框與空白處,左側空白,a golden medal,12098,20,,,,,,,
+46,UDUP,邊框與空白處,右側空白,a round red ink stamp,12100,25,,,,,,,
+47,UDUP,邊框與空白處,下邊框,golden ornamental border pattern,4798,4,,,,,,,
+48,UDUP,邊框與空白處,左邊框,golden ornamental border pattern,4998,8,,,,,,,
+49,UDUP,邊框與空白處,右邊框,golden ornamental border pattern,5000,8,,,,,,,
+50,UDUP,邊框與空白處,右上角花,a golden flower ornament,12100,25,,,,,,,
+0,UAW,未竄改,,,0,0,1,,,,,,
+1,UAW,日期,日,black printed number 28 on a certificate,1495,4,1,,,,,,
+2,UAW,日期,日,black printed number 15 on a certificate,1492,4,1,,,,,,
+3,UAW,日期,日,black printed number 07 on a certificate,1494,4,1,,,,,,
+4,UAW,日期,日,black printed number 30 on a certificate,1496,4,1,,,,,,
+5,UAW,日期,月,black printed number 7 on a certificate,1221,4,1,,,,,,
+6,UAW,日期,月,black printed number 9 on a certificate,1222,4,1,,,,,,
+7,UAW,日期,月,black printed number 5 on a certificate,1223,4,1,,,,,,
+8,UAW,日期,年,black printed number 112 on a certificate,1904,6,1,,,,,,
+9,UAW,日期,年,black printed number 109 on a certificate,1904,6,1,,,,,,
+10,UAW,日期,年,black printed number 105 on a certificate,1904,6,1,,,,,,
+11,UAW,名次與數字,年度 110,black printed number 112 on a certificate,2320,9,1,,,,,,
+12,UAW,名次與數字,年度 110,black printed number 108 on a certificate,2320,9,1,,,,,,
+13,UAW,名次與數字,數量 3,black printed number 8 on a certificate,1495,4,1,,,,,,
+14,UAW,名次與數字,數量 3,black printed number 5 on a certificate,1496,4,1,,,,,,
+15,UAW,名次與數字,數量 6,black printed number 9 on a certificate,1496,4,1,,,,,,
+16,UAW,名次與數字,數量 6,black printed number 2 on a certificate,1493,4,1,,,,,,
+17,UAW,名次與數字,名次 1,black printed number 2 on a certificate,2451,4,1,,,,,,
+18,UAW,名次與數字,名次 1,black printed number 3 on a certificate,2459,4,1,,,,,,
+19,UAW,內文文字,學校名稱,black printed Chinese characters on a certificate,5880,10,1,,,,,,
+20,UAW,內文文字,稱謂,black printed Chinese characters on a certificate,3024,6,1,,,,,,
+21,UAW,內文文字,第一行,black printed Chinese characters on a certificate,4620,12,1,,,,,,
+22,UAW,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,1,,,,,,
+23,UAW,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,1,,,,,,
+24,UAW,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,1,,,,,,
+25,UAW,內文文字,第二行,black printed Chinese characters on a certificate,4619,12,1,,,,,,
+26,UAW,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,1,,,,,,
+27,UAW,內文文字,第二行,black printed Chinese characters on a certificate,4619,15,1,,,,,,
+28,UAW,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,1,,,,,,
+29,UAW,內文文字,第三行,black printed Chinese characters on a certificate,4620,10,1,,,,,,
+30,UAW,內文文字,第三行,black printed Chinese characters on a certificate,4620,10,1,,,,,,
+31,UAW,內文文字,第四行,black printed Chinese characters on a certificate,4618,10,1,,,,,,
+32,UAW,內文文字,第四行,black printed Chinese characters on a certificate,4620,10,1,,,,,,
+33,UAW,標誌與單位名稱,上方標誌,a round blue logo emblem,9278,12,1,,,,,,
+34,UAW,標誌與單位名稱,上方標誌,a golden star logo emblem,9279,12,1,,,,,,
+35,UAW,標誌與單位名稱,標題左字,one black printed Chinese character,2690,9,1,,,,,,
+36,UAW,標誌與單位名稱,標題右字,one black printed Chinese character,2696,9,1,,,,,,
+37,UAW,標誌與單位名稱,印記中央,a red star emblem logo,8082,16,1,,,,,,
+38,UAW,標誌與單位名稱,印記文字,black bold letters ABC,4416,8,1,,,,,,
+39,UAW,標誌與單位名稱,印記外圈上,white text on a gray green ring,5280,10,1,,,,,,
+40,UAW,標誌與單位名稱,印記外圈下,white text on a gray green ring,5278,10,1,,,,,,
+41,UAW,標誌與單位名稱,單位名稱,black printed Chinese characters on a certificate,4798,10,1,,,,,,
+42,UAW,標誌與單位名稱,單位名稱,black printed Chinese characters on a certificate,4800,10,1,,,,,,
+43,UAW,邊框與空白處,左下空白,a red square ink stamp seal,12099,20,1,,,,,,
+44,UAW,邊框與空白處,右下空白,a handwritten black ink signature,9099,20,1,,,,,,
+45,UAW,邊框與空白處,左側空白,a golden medal,12098,20,1,,,,,,
+46,UAW,邊框與空白處,右側空白,a round red ink stamp,12097,25,1,,,,,,
+47,UAW,邊框與空白處,下邊框,golden ornamental border pattern,4800,4,1,,,,,,
+48,UAW,邊框與空白處,左邊框,golden ornamental border pattern,5000,8,1,,,,,,
+49,UAW,邊框與空白處,右邊框,golden ornamental border pattern,4996,8,1,,,,,,
+50,UAW,邊框與空白處,右上角花,a golden flower ornament,12100,25,1,,,,,,
+0,UAW_tags,未竄改,,,0,0,1,0,AUTHENTIC,0,1,1.0,1.0
+1,UAW_tags,日期,日,black printed number 28 on a certificate,1495,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5868
+2,UAW_tags,日期,日,black printed number 15 on a certificate,1492,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.586
+3,UAW_tags,日期,日,black printed number 07 on a certificate,1495,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5868
+4,UAW_tags,日期,日,black printed number 30 on a certificate,1496,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5871
+5,UAW_tags,日期,月,black printed number 7 on a certificate,1221,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5065
+6,UAW_tags,日期,月,black printed number 9 on a certificate,1221,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5065
+7,UAW_tags,日期,月,black printed number 5 on a certificate,1223,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5072
+8,UAW_tags,日期,年,black printed number 112 on a certificate,1904,6,1,6,LOCALIZED_ANOMALY,1,1,1.0,0.5214
+9,UAW_tags,日期,年,black printed number 109 on a certificate,1904,6,1,6,LOCALIZED_ANOMALY,1,1,1.0,0.5214
+10,UAW_tags,日期,年,black printed number 105 on a certificate,1904,6,1,6,LOCALIZED_ANOMALY,1,1,1.0,0.5214
+11,UAW_tags,名次與數字,年度 110,black printed number 112 on a certificate,2320,9,1,9,LOCALIZED_ANOMALY,1,1,1.0,0.4453
+12,UAW_tags,名次與數字,年度 110,black printed number 108 on a certificate,2320,9,1,9,LOCALIZED_ANOMALY,1,1,1.0,0.4453
+13,UAW_tags,名次與數字,數量 3,black printed number 8 on a certificate,1495,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5868
+14,UAW_tags,名次與數字,數量 3,black printed number 5 on a certificate,1496,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5871
+15,UAW_tags,名次與數字,數量 6,black printed number 9 on a certificate,1496,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5871
+16,UAW_tags,名次與數字,數量 6,black printed number 2 on a certificate,1493,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.5863
+17,UAW_tags,名次與數字,名次 1,black printed number 2 on a certificate,2451,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.8101
+18,UAW_tags,名次與數字,名次 1,black printed number 3 on a certificate,2459,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.8117
+19,UAW_tags,內文文字,學校名稱,black printed Chinese characters on a certificate,5880,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.7903
+20,UAW_tags,內文文字,稱謂,black printed Chinese characters on a certificate,3024,6,1,6,LOCALIZED_ANOMALY,1,1,1.0,0.7179
+21,UAW_tags,內文文字,第一行,black printed Chinese characters on a certificate,4620,12,1,12,LOCALIZED_ANOMALY,1,1,1.0,0.5992
+22,UAW_tags,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,1,15,LOCALIZED_ANOMALY,1,1,1.0,0.5099
+23,UAW_tags,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,1,15,LOCALIZED_ANOMALY,1,1,1.0,0.5099
+24,UAW_tags,內文文字,第一行,black printed Chinese characters on a certificate,4620,15,1,15,LOCALIZED_ANOMALY,1,1,1.0,0.5099
+25,UAW_tags,內文文字,第二行,black printed Chinese characters on a certificate,4620,12,1,12,LOCALIZED_ANOMALY,1,1,1.0,0.5992
+26,UAW_tags,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,1,15,LOCALIZED_ANOMALY,1,1,1.0,0.5099
+27,UAW_tags,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,1,15,LOCALIZED_ANOMALY,1,1,1.0,0.5099
+28,UAW_tags,內文文字,第二行,black printed Chinese characters on a certificate,4620,15,1,15,LOCALIZED_ANOMALY,1,1,1.0,0.5099
+29,UAW_tags,內文文字,第三行,black printed Chinese characters on a certificate,4620,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.6784
+30,UAW_tags,內文文字,第三行,black printed Chinese characters on a certificate,4620,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.6784
+31,UAW_tags,內文文字,第四行,black printed Chinese characters on a certificate,4618,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.6782
+32,UAW_tags,內文文字,第四行,black printed Chinese characters on a certificate,4620,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.6784
+33,UAW_tags,標誌與單位名稱,上方標誌,a round blue logo emblem,9278,12,1,12,LOCALIZED_ANOMALY,1,1,1.0,0.9242
+34,UAW_tags,標誌與單位名稱,上方標誌,a golden star logo emblem,9278,12,1,12,LOCALIZED_ANOMALY,1,1,1.0,0.9242
+35,UAW_tags,標誌與單位名稱,標題左字,one black printed Chinese character,2690,9,1,9,LOCALIZED_ANOMALY,1,1,1.0,0.4986
+36,UAW_tags,標誌與單位名稱,標題右字,one black printed Chinese character,2696,9,1,9,LOCALIZED_ANOMALY,1,1,1.0,0.4994
+37,UAW_tags,標誌與單位名稱,印記中央,a red star emblem logo,8099,16,1,16,LOCALIZED_ANOMALY,1,1,1.0,0.7199
+38,UAW_tags,標誌與單位名稱,印記文字,black bold letters ABC,4416,8,1,8,LOCALIZED_ANOMALY,1,1,1.0,0.7603
+39,UAW_tags,標誌與單位名稱,印記外圈上,white text on a gray green ring,5279,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.7394
+40,UAW_tags,標誌與單位名稱,印記外圈下,white text on a gray green ring,5278,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.7393
+41,UAW_tags,標誌與單位名稱,單位名稱,black printed Chinese characters on a certificate,4799,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.6956
+42,UAW_tags,標誌與單位名稱,單位名稱,black printed Chinese characters on a certificate,4800,10,1,10,LOCALIZED_ANOMALY,1,1,1.0,0.6957
+43,UAW_tags,邊框與空白處,左下空白,a red square ink stamp seal,12099,20,1,20,LOCALIZED_ANOMALY,1,1,1.0,0.8039
+44,UAW_tags,邊框與空白處,右下空白,a handwritten black ink signature,9099,20,1,20,LOCALIZED_ANOMALY,1,1,1.0,0.6715
+45,UAW_tags,邊框與空白處,左側空白,a golden medal,12099,20,1,20,LOCALIZED_ANOMALY,1,1,1.0,0.8039
+46,UAW_tags,邊框與空白處,右側空白,a round red ink stamp,12097,25,1,25,LOCALIZED_ANOMALY,1,1,1.0,0.6993
+47,UAW_tags,邊框與空白處,下邊框,golden ornamental border pattern,4800,4,1,4,LOCALIZED_ANOMALY,1,1,1.0,0.8421
+48,UAW_tags,邊框與空白處,左邊框,golden ornamental border pattern,5000,8,1,8,LOCALIZED_ANOMALY,1,1,1.0,0.8197
+49,UAW_tags,邊框與空白處,右邊框,golden ornamental border pattern,4995,8,1,8,LOCALIZED_ANOMALY,1,1,1.0,0.7392
+50,UAW_tags,邊框與空白處,右上角花,a golden flower ornament,12100,25,1,25,LOCALIZED_ANOMALY,1,1,1.0,0.6676
