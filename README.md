@@ -1,9 +1,9 @@
 結合強健型與脆弱型浮水印之文字影像來源追蹤與竄改定位機制
 高等密碼學期末專題　劉帩妘
 
-[技術報告](report/期末報告.pdf) ｜ [程式示範](Demo.ipynb) ｜ [實驗紀錄](results/cases.csv)
+[程式示範](Demo.ipynb) ｜ [實驗紀錄](results/cases.csv)
 
-影片 https://youtu.be/OfEbySwzVgc
+影片 [https://youtu.be/OfEbySwzVgc](https://youtu.be/OfEbySwzVgc)
 
 嵌入時，程式先依照 64 位元的文件編號，把兩種 UAW 底紋鋪在獎狀的淺色背景上。我沿用底紋的分塊方式，以每個 30×30 像素的區塊為單位，將區塊內容、位置、尺寸、邊緣標記和文件編號一起用金鑰做 HMAC-SHA-256 運算，取前 128 位元當作檢查標籤，藏在區塊外圈的最低有效位元。
 
